@@ -1,0 +1,98 @@
+body {
+    background-color: #000;
+    color: #6709e3;
+    font-size: 1.5rem;
+    line-height: 1;
+    text-align: center;
+    font-family: consolas;
+}
+
+
+#central {
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5rem;
+    text-align: center;
+}
+
+.genCentre {
+    max-width: fit-content;
+    margin: 1rem auto 1rem auto;
+    text-align: center;
+}
+
+.card-body {
+    background-color: #000;
+    padding: 5rem;
+    border-color: #3c02cf;
+}
+
+
+a {
+    color: #6709e3;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #3c02cf;
+    text-decoration: none;
+}
+
+.return {
+    font-size: 0.8rem;
+}
+
+img {
+    height: 15rem;
+    filter: opacity(70%);
+    border-radius: 0.25rem;
+}
+
+.main-block {
+    padding: 3rem;
+    margin-top: 4rem;
+}
+
+input {
+    background-color: #000;
+    color: #000;
+    border: none;
+    font-size: 0.8rem;
+    width: 30rem;
+    text-align: center;
+}
+
+input::placeholder {
+    color: #6709e3;
+}
+
+input:focus {
+    outline: none;
+}
+
+.btn, button {
+    background-color: #000;
+    color: #6709e3;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+    border-color: #3c02cf;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 0.375rem 0.75rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.btn:hover, .btn:active, button:hover {
+    background-color: #3c02cf;
+    color: #6709e3;
+    border-color: #3c02cf;
+}
+
+button:active {
+    background-color: #000;
+    color: #000;
+    border-color: #000;
+}
